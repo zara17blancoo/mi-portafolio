@@ -1,0 +1,159 @@
+/* Estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f8f5fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1, h2 {
+  color: #4a148c;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Navbar */
+header {
+  background: linear-gradient(90deg, #7b1fa2, #9c27b0);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd54f;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(120deg, #9c27b0, #ba68c8);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.btn {
+  background: #fff;
+  color: #7b1fa2;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffd54f;
+  color: #4a148c;
+}
+
+/* Acerca de mí */
+.about {
+  padding: 60px 20px;
+}
+
+.about-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.perfil {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #9c27b0;
+}
+
+/* Habilidades */
+.skills {
+  background: #f3e5f5;
+  padding: 60px 20px;
+}
+
+.skill {
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+.bar {
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 15px;
+}
+
+.level {
+  background: linear-gradient(90deg, #7b1fa2, #ba68c8);
+  height: 100%;
+}
+
+/* Proyectos */
+.projects {
+  padding: 60px 20px;
+}
+
+.project-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project {
+  background: linear-gradient(120deg, #9c27b0, #7b1fa2);
+  color: white;
+  padding: 40px;
+  border-radius: 15px;
+  width: 250px;
+  text-align: center;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: scale(1.05);
+}
+
+/* Contacto */
+.contact {
+  background: #ede7f6;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background: #7b1fa2;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
